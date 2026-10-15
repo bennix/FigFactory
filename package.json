@@ -18,7 +18,7 @@
     "test:local-stages-smoke": "node scripts/local-stages-smoke.cjs",
     "test:local-lifecycle": "electron tests/local-lifecycle-desktop.cjs"
   },
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "dependencies": {
     "ag-psd": "^31.0.2",
     "dompurify": "^3.4.16",
